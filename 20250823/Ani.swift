@@ -1,0 +1,36 @@
+//
+//  Ani.swift
+//  20250823
+//
+//  Created by Ting yun Hsiao on 2025/8/24.
+//
+
+import SwiftUI
+
+struct Ani: View {
+    let drama:information
+    
+    var body: some View {
+        VStack {
+            Image(drama.image)
+                .resizable()
+                .scaledToFit()
+            Text(drama.introduction)
+                .padding()
+        }
+        .navigationTitle(drama.name)
+        
+    }
+}
+
+#Preview {
+    NavigationStack{
+        Ani(drama:information(name: "夜櫻家大作戰", image: "夜櫻海報", introduction:"""
+高中生朝野太陽因為家人的意外過世而恐懼與他人來往，僅有青梅竹馬夜櫻六美能與他正常對話，兩人的關係引起六美的哥哥凶一郎不滿。夜櫻六美是間諜家族夜櫻家的女兒，而凶一郎則是世上最優秀的間諜之一，他因為過去的失誤而對六美過度保護，並將靠近六美的外人全都打個半死。為了保住太陽的性命，太陽和六美結婚，成為夜櫻家的成員。
+
+夜櫻家是江戶時代著名的忍者世家，家族中的成員都身懷絕技，在這當中誕生出的普通人則會被奉為「當家」，身為夜櫻家第十代當家的六美自小便屢遭暗殺，太陽開始鍛鍊自己以求能守護六美的安全，同時也和凶一郎以外的家人打好關係，並對付了幾個不法之徒。
+"""))
+        
+        
+    }
+}
